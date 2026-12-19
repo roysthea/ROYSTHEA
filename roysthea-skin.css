@@ -293,3 +293,58 @@ display: none;
 .dark-mode .icon-dark {
 display: block;
 }
+/* Lengkapi selector div topbar agar 1 baris penuh */
+.rd-topbar-left {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-shrink: 0 !important;
+}
+
+.rd-topbar-ref .mp-search-wrap {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  height: 34px !important;
+  padding: 0 11px !important;
+  border-radius: 999px !important;
+  background: #ffffff !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.10) !important;
+  box-sizing: border-box !important;
+}
+
+.rd-topbar-ref .mp-search-icon {
+  flex: 0 0 18px !important;
+  width: 18px !important;
+  height: 18px !important;
+  color: #6b7280 !important;
+}
+
+.rd-topbar-ref .mp-search-input {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  color: #1f2937 !important;
+  font-size: 12px !important;
+}
+
+.dark-mode .rd-topbar-ref .mp-search-wrap {
+  background: #242424 !important;
+  box-shadow: none !important;
+}
+
+.dark-mode .rd-topbar-ref .mp-search-input {
+  color: #f3f4f6 !important;
+}
+
+/* Rapikan z-index jass agar tidak menimpa dasi */
+.header-jass {
+  z-index: 2 !important;
+  margin-top: -10px !important;
+}
