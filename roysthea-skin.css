@@ -86,6 +86,17 @@ border-radius: 25px 25px 0 0 !important;
 margin: 12px 11px -34px 11px !important;
 overflow: visible !important;
 }
+#header-main,
+.header-navigation,
+#LinkList1 {
+display: flex !important;
+flex-wrap: wrap !important;
+justify-content: center !important;
+width: 100% !important;
+margin: 5px 0 !important;
+color: #ffffff !important;
+fill: currentColor !important;
+}
 .header-dasi {
 background-image: var(--rd-header-dasi);
 background-repeat: no-repeat !important;
@@ -117,60 +128,54 @@ text-overflow: ellipsis !important;
 text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
 }
 .header-dasi {
-  position: relative !important;
-  z-index: 5 !important;
-  display: flex !important;
-  align-items: center !important;
-  height: 32px !important;
-  min-height: 32px !important;
-  max-height: 32px !important;
-  margin: -14px 11px 0 11px !important;
-  padding: 0 10px !important;
-  border-radius: 0 0 18px 18px !important;
-  overflow: hidden !important;
+position: relative !important;
+z-index: 5 !important;
+display: flex !important;
+align-items: center !important;
+height: 32px !important;
+min-height: 32px !important;
+max-height: 32px !important;
+margin: -14px 11px 0 11px !important;
+padding: 0 10px !important;
+border-radius: 0 0 18px 18px !important;
+overflow: hidden !important;
 }
-
 .rd-dasi-ticker {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
-  white-space: nowrap;
+position: relative;
+width: 100%;
+overflow: hidden;
+white-space: nowrap;
 }
-
 .rd-dasi-track {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  width: max-content;
-  will-change: transform;
-  animation: rdTickerScroll 16s linear infinite;
+display: inline-flex;
+align-items: center;
+gap: 10px;
+width: max-content;
+will-change: transform;
+animation: rdTickerScroll 16s linear infinite;
 }
-
 .rd-dasi-ticker:hover .rd-dasi-track {
-  animation-play-state: paused;
+animation-play-state: paused;
 }
-
 .rd-dasi-track span {
-  color: #ffffff !important;
-  font-size: 11px !important;
-  line-height: 1.2 !important;
-  white-space: nowrap !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
+color: #ffffff !important;
+font-size: 11px !important;
+line-height: 1.2 !important;
+white-space: nowrap !important;
+text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
 }
-
 @keyframes rdTickerScroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+0% {
+transform: translateX(0);
 }
-
+100% {
+transform: translateX(-50%);
+}
+}
 @media (prefers-reduced-motion: reduce) {
-  .rd-dasi-track {
-    animation: none;
-  }
+.rd-dasi-track {
+animation: none;
+}
 }
 .header-jass {
 width: 100%;
